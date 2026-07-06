@@ -1,3 +1,9 @@
+# Cloud Native Sample App
+
+A minimal Spring Boot "greeting" microservice used as a cloud-native reference app, with Helm chart, Kubernetes/OpenShift manifests, and a Tekton build/GitOps pipeline.
+
+> Maintained by **IBM Client Engineering**. Adapted from the `ibm-cloud-architecture` cloud-native reference sample and extended for the Platform Engineering bootcamp (OpenShift resources, Tekton pipelines, Apple Silicon support).
+
 ### Requirements
 * [Maven](https://maven.apache.org/install.html)
 * Java 8: Any compliant JVM should work.
